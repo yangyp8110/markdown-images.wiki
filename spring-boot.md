@@ -8,8 +8,7 @@
 ![image](https://raw.githubusercontent.com/yangyp8110/markdown-images/master/maven-new-spring-boot-project/2-project.png)
 
 >pom.xml文件:
-```
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+`<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
@@ -33,9 +32,8 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
-</project>
+</project>`
 
-```
 ## 配置项目
 >一、打开settings.xml，配置本地仓库：
  <localRepository>C:\Users\yangyp\.m2\libs</localRepository>
